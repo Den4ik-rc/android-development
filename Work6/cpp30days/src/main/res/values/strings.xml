@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">30 дней C++</string>
+  <string name="day_number">День %1$d</string>
+  <string name="expand">Подробнее</string>
+  <string name="collapse">Свернуть</string>
+  <string name="day_1_title">Первая программа</string>
+  <string name="day_1_description">Установи компилятор (g++ или clang++) и напиши программу с #include &lt;iostream&gt; и std::cout &lt;&lt; "Hello, C++!\\n". Скомпилируй и запусти её из терминала.</string>
+  <string name="day_2_title">Этапы компиляции</string>
+  <string name="day_2_description">Разберись, как исходный код проходит препроцессор, компилятор и компоновщик. Попробуй собрать программу с флагами -Wall -Wextra -std=c++20.</string>
+  <string name="day_3_title">Переменные и типы данных</string>
+  <string name="day_3_description">Изучи базовые типы: int, double, char, bool. Проверь их размер оператором sizeof и попробуй инициализацию фигурными скобками int x{42};.</string>
+  <string name="day_4_title">Константы и auto</string>
+  <string name="day_4_description">Узнай разницу между const и constexpr. Попрактикуйся в выводе типов через auto, не теряя читаемости кода.</string>
+  <string name="day_5_title">Ввод и вывод</string>
+  <string name="day_5_description">Считай числа и строки через std::cin и std::getline. Обрати внимание на перевод строки в буфере после std::cin &gt;&gt; перед вызовом std::getline.</string>
+  <string name="day_6_title">Условия if и switch</string>
+  <string name="day_6_description">Напиши консольный калькулятор на if/else и перепиши его через switch. Не забывай про break и ветку default.</string>
+  <string name="day_7_title">Циклы for и while</string>
+  <string name="day_7_description">Сравни for, while и do-while. Напиши программу, которая вычисляет сумму и факториал числа, используя break и continue.</string>
+  <string name="day_8_title">Диапазонный for</string>
+  <string name="day_8_description">Пройдись по элементам массива и строки через for (const auto&amp; item : collection). Заметь, насколько чище и безопаснее этот синтаксис.</string>
+  <string name="day_9_title">Функции и параметры</string>
+  <string name="day_9_description">Вынеси повторяющуюся логику в функции. Сравни передачу аргументов по значению, по ссылке (&amp;) и по константной ссылке (const &amp;).</string>
+  <string name="day_10_title">Перегрузка и значения по умолчанию</string>
+  <string name="day_10_description">Напиши несколько перегруженных функций print() для разных типов и добавь параметры со значениями по умолчанию.</string>
+  <string name="day_11_title">std::array и std::vector</string>
+  <string name="day_11_description">Создай динамический массив std::vector, добавляй элементы через push_back и emplace_back, и сравни методы size() и capacity().</string>
+  <string name="day_12_title">Строки std::string и string_view</string>
+  <string name="day_12_description">Поработай с методами find, substr и append у std::string. Передай строку в функцию через std::string_view без лишнего копирования.</string>
+  <string name="day_13_title">Указатели и адреса</string>
+  <string name="day_13_description">Изучи операторы &amp; (взятие адреса) и * (разыменование). Всегда инициализируй пустой указатель значением nullptr и проверяй его перед использованием.</string>
+  <string name="day_14_title">Ссылки vs указатели</string>
+  <string name="day_14_description">Пойми, почему ссылка не может быть пустой и не переназначается. Используй ссылки по умолчанию, а указатели — когда значение может отсутствовать.</string>
+  <string name="day_15_title">Стек и куча</string>
+  <string name="day_15_description">Разбери разницу между автоматической памятью на стеке и динамической в куче. Посмотри, почему ручные new/delete легко приводят к утечкам.</string>
+  <string name="day_16_title">Структуры и классы</string>
+  <string name="day_16_description">Опиши структуру Point и класс BankAccount с приватными полями и публичными методами. Сравни модификаторы доступа public и private.</string>
+  <string name="day_17_title">Конструкторы и списки инициализации</string>
+  <string name="day_17_description">Напиши конструкторы со списком инициализации полей : x(x), y(y). Пойми, зачем помечать одноаргументные конструкторы словом explicit.</string>
+  <string name="day_18_title">Деструкторы и принцип RAII</string>
+  <string name="day_18_description">Узнай главный идиоматичный принцип C++ — RAII: ресурс захватывается в конструкторе и автоматически освобождается в деструкторе при выходе из области видимости.</string>
+  <string name="day_19_title">Наследование и полиморфизм</string>
+  <string name="day_19_description">Создай базовый класс Shape с виртуальным методом area() и наследников Circle и Rectangle. Используй override и виртуальный деструктор.</string>
+  <string name="day_20_title">Перегрузка операторов</string>
+  <string name="day_20_description">Добавь к своему классу Vector2D операторы +, == и вывод в поток operator&lt;&lt;, чтобы объекты можно было складывать и печатать как обычные числа.</string>
+  <string name="day_21_title">Шаблоны функций и классов</string>
+  <string name="day_21_description">Напиши шаблонную функцию template&lt;typename T&gt; T maxOf(T a, T b) и простой шаблонный контейнер Box&lt;T&gt;.</string>
+  <string name="day_22_title">Ассоциативные контейнеры</string>
+  <string name="day_22_description">Подсчитай частоту слов в тексте с помощью std::unordered_map и сравни его со std::map и std::set по порядку элементов и скорости.</string>
+  <string name="day_23_title">Алгоритмы STL и итераторы</string>
+  <string name="day_23_description">Отсортируй вектор через std::sort, найди элемент через std::find_if и посчитай сумму с помощью std::accumulate из &lt;algorithm&gt; и &lt;numeric&gt;.</string>
+  <string name="day_24_title">Лямбда-выражения</string>
+  <string name="day_24_description">Напиши лямбду с захватом переменных по значению [=] и по ссылке [&amp;] и передай её как компаратор в std::sort.</string>
+  <string name="day_25_title">Умные указатели</string>
+  <string name="day_25_description">Замени ручной new/delete на std::unique_ptr и std::make_unique. Разберись, когда действительно нужен std::shared_ptr и зачем нужен std::weak_ptr.</string>
+  <string name="day_26_title">Семантика перемещения</string>
+  <string name="day_26_description">Изучи разницу между копированием и перемещением ресурсов. Попробуй передать владение объектом с помощью std::move без лишних аллокаций.</string>
+  <string name="day_27_title">Исключения и std::optional</string>
+  <string name="day_27_description">Обработай ошибку через try/catch с std::runtime_error, а для функций поиска, которые могут ничего не найти, верни std::optional&lt;T&gt;.</string>
+  <string name="day_28_title">Файловые потоки и filesystem</string>
+  <string name="day_28_description">Прочитай текстовый файл через std::ifstream, запиши результат в std::ofstream и проверь пути с помощью &lt;filesystem&gt;.</string>
+  <string name="day_29_title">Заголовочные файлы и CMake</string>
+  <string name="day_29_description">Разбей программу на .h и .cpp с #pragma once и напиши минимальный CMakeLists.txt для сборки многофайлового проекта.</string>
+  <string name="day_30_title">Мини-проект на C++</string>
+  <string name="day_30_description">Собери консольный трекер задач с хранением в файле, классами, std::vector, умными указателями и сборкой через CMake. Закрепи всё пройденное за 30 дней.</string>
+</resources>
